@@ -1,0 +1,206 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f6f9;
+color: #333;
+}
+
+
+header {
+background-color: #14213d;
+color: white;
+padding: 25px;
+text-align: center;
+}
+
+header h1 {
+margin-bottom: 20px;
+}
+
+
+nav a {
+color: white;
+text-decoration: none;
+margin: 15px;
+font-size: 17px;
+}
+
+nav a:hover {
+color: #fca311;
+}
+
+
+main {
+padding: 40px;
+min-height: 70vh;
+}
+
+h2 {
+color: #14213d;
+margin-bottom: 20px;
+}
+
+section {
+background-color: white;
+padding: 25px;
+margin-bottom: 25px;
+border-radius: 10px;
+}
+
+
+.presentation {
+text-align: center;
+padding: 60px 20px;
+}
+
+.presentation h3 {
+margin: 20px;
+color: #fca311;
+font-size: 25px;
+}
+
+.presentation p {
+font-size: 18px;
+margin-bottom: 30px;
+}
+
+.btn {
+background-color: #14213d;
+color: white;
+padding: 12px 25px;
+text-decoration: none;
+border-radius: 5px;
+}
+
+
+.projets {
+display: grid;
+grid-template-columns: repeat(2, 4fr);
+gap: 20px;
+}
+
+.projet {
+background-color: #e5e5e5;
+padding: 25px;
+border-radius: 10px;
+}
+
+
+ul {
+padding-left: 25px;
+}
+
+li {
+margin: 10px;
+}
+
+
+.contact {
+max-width: 600px;
+margin: auto;
+}
+
+form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+input, textarea {
+padding: 12px;
+border: 1px solid #ccc;
+border-radius: 5px;
+}
+
+textarea {
+height: 120px;
+}
+
+button {
+background-color: #14213d;
+color: white;
+padding: 12px;
+border: none;
+border-radius: 5px;
+cursor: pointer;
+}
+
+button:hover, .btn:hover {
+background-color: #fca311;
+color: #14213d;
+}
+
+
+footer {
+background-color: #14213d;
+color: white;
+text-align: center;
+padding: 20px;
+}
+
+
+@media (max-width: 600px) {
+
+nav a {
+    display: block;
+    margin: 10px;
+}
+
+main {
+    padding: 15px;
+}
+
+.projets {
+    grid-template-columns: repeat(2,2fr);
+}
+
+}
+.photo{
+    width:180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #fca311;
+    margin: 20px;
+}
+.a{
+    color:#e5e5e5;
+}
+.im{
+    display: inline;
+}
+.lightbox {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.lightbox img {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+}
+
+#fermer {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1001;
+}

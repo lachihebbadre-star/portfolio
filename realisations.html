@@ -1,0 +1,78 @@
+<!DOCTYPE html><html lang="fr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Mes Réalisations</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<div id="lightbox" class="lightbox">
+
+    <span id="fermer">&times;</span>
+
+    <img id="imageGrande" src="" alt="Image agrandie">
+
+</div>
+<body>
+    <header>
+        <button id="bts" class="bts">🌙</button>
+    <h1>Mes Réalisations</h1>
+
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="competances.html">Compétences</a>
+        <a href="realisations.html">Réalisations</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<main>
+
+    <h2>Mes projets</h2>
+<div class="filtres">
+
+<button
+
+onclick="filtrer('Tous')">Tous</button> <button
+
+onclick="filtrer('Web')">Web</button>
+
+<button
+
+onclick="filtrer('Programmation')">Programmation</button>
+
+</div>
+    <section class="projets">
+
+        <div class="projet" data-categorie="Web">
+            <h3>Projet 1</h3>
+            <p>Création d'une page web avec HTML.</p>
+            <img src="c:\Users\Badre\Pictures\OIP (2).webp" alt="html" style="width: 500px;height: 200px;" onclick="ouvrir(this)">
+        </div>
+
+        <div class="projet" data-categorie="Web">
+            <h3>Projet 2</h3>
+            <p>Création d'un design avec CSS.</p>
+            <img src="c:\Users\Badre\Pictures\OIP.jpg" alt="css" style="width: 500px;height: 200px; " onclick="ouvrir(this)"> 
+        </div>
+
+        <div class="projet" data-categorie="Programmation">
+            <h3>Projet 3</h3>
+            <p>Programme simple avec le langage C.</p>
+            <img src="c:\Users\Badre\Pictures\langage-c.jpg" alt="c" style="width: 500px;height: 200px;" onclick="ouvrir(this)">
+        </div>
+
+        <div class="projet" data-categorie="Programmation">
+            <h3>Projet 4</h3>
+            <p>Programme avec Python.</p>
+            <img src="c:\Users\Badre\Pictures\OIP (3).webp" alt="Python" style="width: 500px;height: 200px;" onclick="ouvrir(this)">
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>© 2026 Badreddine Lachiheb</p>
+</footer>
+
+</body></html>
