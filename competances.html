@@ -4,13 +4,15 @@
 
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
-</head><body>
+</head>
+
+<body>
   
     <header>
         
     <h1>Mes Compétences</h1>
-
-    <nav>
+     <button onclick="menu()">☰</button>
+    <nav id="menu">
         <a href="index.html">Accueil</a>
         <a href="competances.html">Compétences</a>
         <a href="realisations.html">Réalisations</a>
@@ -19,19 +21,35 @@
 </header>
 
 <main>
-
-    <section>
+<button onclick="tab(0)" >Techniques</button>
+<button onclick="tab(1)" >Transversales</button>
+<button onclick="tab(2)" >Parcours</button>
+<button onclick="tab(3)" >Intérêts</button>
+    <section class="onglet">
         <h2>Compétences techniques</h2>
 
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>Langage C</li>
-            <li>Python</li>
-        </ul>
+            <button onclick="afficher(this)">HTML</button>
+    <p style="display:none">
+        Langage de création des pages web.
+    </p>
+
+    <button onclick="afficher(this)">CSS</button>
+    <p style="display:none">
+        Langage de mise en forme des pages web.
+    </p>
+
+    <button onclick="afficher(this)">Python</button>
+    <p style="display:none">
+        Langage de programmation.
+    </p>
+
+    <button onclick="afficher(this)">Langage C</button>
+    <p style="display:none">
+        Langage de programmation.
+    </p>
     </section>
 
-    <section>
+    <section class="onglet">
         <h2>Compétences transversales</h2>
 
         <ul>
@@ -42,7 +60,7 @@
         </ul>
     </section>
 
-    <section>
+    <section class="onglet">
         <h2>Parcours</h2>
 
         <p>
@@ -52,7 +70,7 @@
         
 
     </section>
-    <section>
+    <section class="onglet">
         <h2>Centres d'intérêts</h2>
 
         <ul>

@@ -4,12 +4,15 @@
 
 <link rel="stylesheet" href="style.css">
 <script src="script.js" defer></script>
-</head><body>
+</head>
+
+<body>
     <header>
         <button id="bts" class="btn">🌙</button>
     <h1>Contactez-moi</h1>
 
-    <nav>
+    <button onclick="menu()">☰</button>
+    <nav id="menu">
         <a href="index.html">Accueil</a>
         <a href="competances.html">Compétences</a>
         <a href="realisations.html">Réalisations</a>
@@ -23,12 +26,12 @@
 
         <h2>Envoyez-moi un message</h2>
 
-        <form>
+        <form id="formContact">
 
             <label for="nom">Nom :</label>
             <input type="text" id="nom" name="nom"
                 placeholder="Votre nom" required>
-            <label for="nom">Prénom :</label>
+            <label for="prenom">Prénom :</label>
             <input type="text" id="prenom" name="prenom"
                 placeholder="Votre prénom" required>
             <label for="email">Email :</label>
@@ -50,9 +53,9 @@
 
 <footer>
  <div class="im"><p> <a class="a">lachihebbadre@gmail.com</a></p>
-    <a><img src="c:\Users\Badre\Pictures\télécharger.webp" alt="insta" style="width: 30px;height: 30px;"></a>
-    <a><img src="c:\Users\Badre\Pictures\OIP.webp" alt="face" style="width: 30px;height: 30px;"></a>
-<a><img src="c:\Users\Badre\Pictures\OIP (1).webp" alt="face" style="width: 30px;height: 30px;"></a></div>
+    <a><img src="c:\Users\Badre\Pictures\télécharger.webp" alt="insta" style="width: 30px;height: 30px;" class="b"></a>
+    <a><img src="c:\Users\Badre\Pictures\OIP.webp" alt="face" style="width: 30px;height: 30px;" class="b"></a>
+<a><img src="c:\Users\Badre\Pictures\OIP (1).webp" alt="face" style="width: 30px;height: 30px;" class="b"></a></div>
 
 </footer>
 

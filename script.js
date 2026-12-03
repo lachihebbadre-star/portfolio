@@ -1,7 +1,10 @@
 
+
+
 let btn = document.getElementById("bts");
 
-btn.onclick = function() {
+if (btn) {
+    btn.onclick = function() {
 
     if (document.body.style.backgroundColor == "black") {
         document.body.style.backgroundColor = "white";
@@ -17,6 +20,8 @@ btn.onclick = function() {
     }
 
 };
+}
+
 function filtrer(categorie) {
 
     let projets = document.querySelectorAll(".projet");
@@ -55,5 +60,77 @@ document.addEventListener("keydown", function(event) {
         document.getElementById("lightbox").style.display = "none";
     }
 });
+
+
+
+
+const form = document.getElementById("formContact");
+
+if (form) {
+    form.addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        const nom = document.getElementById("nom").value.trim();
+        const prenom = document.getElementById("prenom").value.trim();
+        const email = document.getElementById("email").value.trim();
+        const message = document.getElementById("message").value.trim();
+
+        if (nom.length < 2) {
+            alert("Nom invalide (2 lettres minimum)");
+            return;
+        }
+        if (prenom.length < 2) {
+            alert("Prénom invalide (2 lettres minimum)");
+            return;
+        }
+        if (!email.includes("@") || !email.includes(".")) {
+            alert("Email invalide");
+            return;
+        }
+        if (message.length < 10) {
+            alert("Le message doit contenir au moins 10 caractères");
+            return;
+        }
+
+        alert("Message envoyé avec succès !");
+        form.reset();
+    });
+}
+
+
+function tab(n) {
+
+    let sections = document.querySelectorAll(".onglet");
+
+    sections.forEach(function(s) {
+        s.style.display = "none";
+    });
+
+    sections[n].style.display = "block";
+}
+function menu() {
+
+    let m = document.getElementById("menu");
+
+    if (m.style.display == "none") {
+        m.style.display = "block";
+    }
+    else {
+        m.style.display = "none";
+    }
+
+}
+function afficher(btn) {
+
+    let p = btn.nextElementSibling;
+
+    if (p.style.display == "none") {
+        p.style.display = "block";
+    }
+    else {
+        p.style.display = "none";
+    }
+
+}
 
 
